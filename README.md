@@ -62,3 +62,7 @@ Firmware builds on it; nothing has run on a G board yet, and SERCOM4/5 and CAN1 
 The CAN driver in `chip_atsam_common` had no consumer at all until this package existed - the
 D21 has no CAN peripheral - so an E17A firmware was the first to compile it since the SDK
 moved to C++26. It builds; it has not been run against a bus.
+
+## License
+
+MIT, see [LICENSE](LICENSE). `chip.svd` comes from Microchip under the Apache License 2.0 (its header).
