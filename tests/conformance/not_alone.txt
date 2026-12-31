@@ -2,3 +2,4 @@
 # chip/chip.hpp, which includes the register headers and the chip's own headers (PM.hpp, GCLK.hpp, the *_Traits.hpp)
 # before the shared drivers. The list is the input of making the headers self-contained; a header that compiles alone
 # again comes off it (then the build compiles it alone).
+atsam_common/TccTone.hpp the SAM D21's so far: no chip/TCC_Traits.hpp here, and the TCC's buffer registers are PERBUF/CCBUFx (D21: PERB/CCBx)
